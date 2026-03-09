@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title> PORTFOLIO-DREPHIS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+       
+            <div class="card">
+                <div class="bg-image"></div>
+                <div class="content">
+                    <div class="header">
+                    <div class="logo"> BIENVENUE PORTFOLIO <span></span></div>
+                </div>
+                
+                <div class="title">RAZAFIMBOLA</div>
+                <div class="name">Tolojanahary <strong>Drephis</strong></div>
+                <div class="nickname">(Tolotra)</div>
+
+                <div class="photo-frame">
+                    <img src="drephis.jpg" alt="Tolotra" onclick="openModal()">
+                </div>
+
+                
+                 <div id="photoModal" class="modal" onclick="closeModal()">
+                    <img src="drephis.jpg">
+                 </div>
+
+                <div class="info">
+                    Etudiant en Informatique à l'EMIT <strong>niveau L1</strong> parcours <strong>Developpement d'Application d'Internet-Intranet(DA2I)</strong>, 18 ans né à Foyer de Vie ANTANANARIVO
+                </div>
+                <div class="quote">
+                    Better stay quiet...
+                </div>
+                <small class="quote-small">
+                    On peut tout accomplir si on le veux vraiment avec l'ambition qui va avec 
+                </small>
+                <hr>
+                <div class="contact">
+                    CONTACT
+                </div>
+                <div class="contact-small">
+                    <p><tr>
+                        <td>numero :</td>
+                        <td><strong>0381107985</strong></td>
+                    </tr></p>
+                    <br>
+                    <p><tr>
+                        <td>e-mail :</td>
+                        <td><strong>drephismike@gmail.com</strong></td>
+                    </tr></p>
+                    <br>
+                    <p><tr>
+                        <td>Localisation :</td>
+                        <td><strong>Fianarantsoa-Madagascar</strong></td>
+                    </tr></p>
+                </div>
+                    
+                </div>
+            </div>
+        
+        <div class="right">
+
+            <section class="section">
+                <h2>Compétences</h2>
+
+                <div class="skill">
+                    <span>HTML</span>
+                    <div class="bar"><div class="progress html"></div></div>
+                </div>
+
+                <div class="skill">
+                    <span>CSS</span>
+                    <div class="bar"><div class="progress css"></div></div>
+                </div>
+
+                <div class="skill">
+                    <span>JavaScript</span>
+                    <div class="bar"><div class="progress js"></div></div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Diplômes</h2>
+                <ul class="diplômes">
+                    <li>BACC serie D avec mention Assez Bien</li>
+                    <li>BEPC </li>
+                    <li>CEPE</li>
+                
+            </section>
+
+
+            <section class="section">
+                <h2>Projets</h2>
+                <div class="project">
+                    <h3>Portfolio Personnel</h3>
+                    <p>Création d'un site web personnel en HTML/CSS avec design .</p>
+                </div>
+
+                <div class="project">
+                    <h3>Portfolio par Groupe</h3>
+                    <p>Creation d'un site web en groupe en HTML/CSS </p>
+                </div>
+            </section>
+
+
+            <section class="section">
+                <h2>Langues</h2>
+                <ul class="langues">
+                    <li> Malagasy (langue maternel)</li>
+                    <li> Français</li>
+                    <li> Anglais</li>
+                </ul>
+            </section>
+
+
+            <section class="section">
+                <h2>Centres d'intérêt</h2>
+                <ul class="interests">
+                    <li> Développement Web</li>
+                    <li> Jeux vidéo</li>
+                    <li> Basketball</li>
+                    <li> Musique </li>
+                </ul>
+            </section>
+            
+        </div>
+    </div>
+        <script>
+            function openModal() {
+                document.getElementById("photoModal").style.display = "flex";
+            }
+
+            function closeModal() {
+                document.getElementById("photoModal").style.display = "none";
+        }
+        </script>
+    </body>
+</html>
